@@ -128,6 +128,3 @@ The SHM10 model represents the final experimental model developed in this resear
 
 BSc (Hons) in Computer Science
 
-## License
-
-See the `LICENSE` file for licensing information.
