@@ -1,0 +1,19 @@
+# Private biometric datasets
+images/
+Test Images/
+*.npz
+Formatted_HandInfo.csv
+Data set.txt
+
+# Python generated files
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Environment and local database files
+.env
+*.db
+*.sqlite
+
+.DS_Store
+Thumbs.db
